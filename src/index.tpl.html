@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>麻雀手帖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>/*CSS*/</style>
+</head>
+<body>
+<div class="petals" aria-hidden="true"></div>
+<header class="hdr">
+  <div class="hdr-in">
+    <div class="logo"><svg viewBox="-10 -10 20 20" aria-hidden="true"><g fill="#e98aa4"><ellipse rx="3.4" ry="5" cy="-5"/><ellipse rx="3.4" ry="5" cy="-5" transform="rotate(72)"/><ellipse rx="3.4" ry="5" cy="-5" transform="rotate(144)"/><ellipse rx="3.4" ry="5" cy="-5" transform="rotate(216)"/><ellipse rx="3.4" ry="5" cy="-5" transform="rotate(288)"/></g><circle r="1.8" fill="#fff3b0"/></svg>麻雀手帖</div>
+    <div class="seg" role="group" aria-label="説明の深さ"><button data-level="basic">入門</button><button data-level="pro">玄人</button></div>
+    <button class="icon-btn" id="themeBtn" aria-label="配色の切り替え">☾ ダーク</button>
+    <button class="icon-btn" id="motionBtn" aria-pressed="false">動きを減らす</button>
+  </div>
+  <div class="wave" aria-hidden="true"></div>
+  <nav class="tabs" role="tablist" aria-label="メニュー"></nav>
+</header>
+<main>
+  <section class="panel" id="p-basics" role="tabpanel" aria-labelledby="t-basics"></section>
+  <section class="panel" id="p-yaku" role="tabpanel" aria-labelledby="t-yaku"></section>
+  <section class="panel" id="p-score" role="tabpanel" aria-labelledby="t-score"></section>
+  <section class="panel" id="p-quiz" role="tabpanel" aria-labelledby="t-quiz"></section>
+  <section class="panel" id="p-play" role="tabpanel" aria-labelledby="t-play"></section>
+</main>
+<footer class="muted">麻雀手帖 ― 桜の和風麻雀ノート。キャラクター名と学校名はオリジナルです。</footer>
+
+<div class="game" id="game" hidden aria-label="対局画面">
+  <div class="g-top">
+    <div class="nps"></div>
+    <div class="g-menu">
+      <button id="gm-assist" aria-pressed="true">🔰アシスト</button>
+      <button id="gm-exit">退出</button>
+    </div>
+  </div>
+  <div class="g-table single">
+    <div id="viewMain"></div>
+    <div id="viewHand" aria-label="手牌（クリックで打牌）"></div>
+    <canvas id="gl" aria-label="3Dの卓"></canvas>
+    <div class="css3d" aria-label="卓"></div>
+    <div class="g-actions" role="group" aria-label="操作"></div>
+    <div class="callouts" aria-live="assertive"></div>
+    <div class="dora-hud" aria-label="ドラ"></div>
+    <div class="seat-tags"></div>
+    <div id="foresee" class="foresee" hidden></div>
+  </div>
+  <div class="g-hand" role="group" aria-label="手牌"></div>
+  <div class="g-info">
+    <div class="g-assist" aria-live="polite"></div>
+    <div class="g-log" aria-label="ログ"></div>
+  </div>
+  <div class="fx" aria-live="polite"></div>
+  <div class="tip" id="tip" hidden></div>
+  <div class="dlg" id="dlg" hidden></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!--FIREBASE-->
+<script>/*ENGINE*/</script>
+<script>/*TILES*/</script>
+<script>/*CONTENT*/</script>
+<script>/*VIEW3D*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
